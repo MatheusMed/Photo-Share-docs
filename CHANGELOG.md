@@ -1,5 +1,29 @@
 # Changelog — Photo Mobile
 
+## 0.1.78 — 16/12/2026
+
+### Novidades
+
+- **portfolio:** álbuns da conta primeiro na tela de Álbuns do portfólio
+- **portfolio:** layout e fundo de cada seção no editor
+- **portfolio:** tela "Estilo" no editor do portfólio
+- **portfolio:** cubit do Estilo e layout/fundo de seção no editor
+- **portfolio:** estilo do site e layout/fundo das seções na camada de dados
+- **portfolio:** status de publicação no editor e tela de pré-visualização (WebView)
+- **portfolio:** publicar e descartar no editor e cubit do link de pré-visualização
+- **portfolio:** regras de navegação da pré-visualização (link no site do app, app=1, links externos)
+- **portfolio:** rascunho e publicação na camada de dados (status, link de pré-visualização, publicar, descartar)
+
+### Correções
+
+- **portfolio:** cores dos temas iguais às do site (docs/PORTFOLIO-API.md, Estilo)
+
+### Outras mudanças
+
+- rascunho, publicação e pré-visualização do portfólio (API_MAP e FEATURES)
+- **portfolio:** dart format na camada de dados de publicação
+- **deps:** webview_flutter para a pré-visualização do portfólio
+
 ## 0.1.65 — 16/12/2026
 
 ### Novidades

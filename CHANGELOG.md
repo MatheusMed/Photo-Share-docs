@@ -1,5 +1,20 @@
 # Changelog — Photo Mobile
 
+## 0.1.65 — 16/12/2026
+
+### Novidades
+
+- **painel:** cards abrem a aba já filtrada, voltar retorna ao painel e sem saudação
+- **upload:** progresso animado ao enviar fotos no álbum e na criação da sala
+
+### Correções
+
+- **portfolio:** price limit R$ 1.000.000,00 like the API; test lint fixes
+
+### Outras mudanças
+
+- Meu portfólio (incl. Valores) in API_MAP and FEATURES
+
 ## 0.1.61 — 15/12/2026
 
 ### Novidades

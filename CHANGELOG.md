@@ -1,5 +1,33 @@
 # Changelog — Photo Mobile
 
+## 0.1.98 — 17/12/2026
+
+### Novidades
+
+- **gif:** tela Criador de GIFs (vídeo ou GIF pronto, ajustes, progresso com cancelar, resultado com salvar, compartilhar e usar no portfólio) e rota /portfolio/gif?destino=
+- **gif:** canal nativo photoshare/video_frames (MediaMetadataRetriever OPTION_CLOSEST no Android, AVAssetImageGenerator sem tolerância no iOS)
+- **gif:** conversão de vídeo em GIF no aparelho (quadros exatos, recorte, velocidade, bumerangue, estimativa e Caber no limite) com package:image em isolate
+- **portfolio:** "Criar GIF de um vídeo" ao lado das fotos da capa e das seções
+- **portfolio:** Estrutura da página (arrastar, setas, mover para o início/fim, restaurar ordem padrão, mostrar/esconder, menu) e blocos personalizados com editor por tipo
+- **portfolio:** Estilo em grupos (Cores, Letras, Botões e cantos, Espaçamento, Cabeçalho e capa, Movimento) com miniaturas das novas opções
+- **portfolio:** Pré-visualizar em todas as telas do editor, "Ver como ficou" abre o site no bloco salvo e alternância celular/tablet
+- **portfolio:** GIFs animados nas grades do editor com selo "GIF" (animatedUrl com o token só para a API; volta à miniatura)
+- **portfolio:** Estilo salva as novas opções (botões, cantos, espaçamento, cabeçalho e capa); testes do editor para estrutura e blocos
+- **portfolio:** editor reordena e liga/desliga blocos da página (otimista com volta no erro), CRUD de blocos personalizados e âncora do bloco salvo
+- **portfolio:** dados da estrutura da página, blocos personalizados, novas opções de estilo e GIF nas fotos (contrato lido de forma defensiva)
+- **upload:** GIF animado só para o portfólio (até 4 MB) e destino de envio de um bloco (slot block)
+- **portfolio:** telas Depoimentos, Como funciona e Perguntas; menu na ordem do site e atalho Pré-visualizar no aviso de salvo
+- **portfolio:** editor dos blocos de lista no cubit (cabeçalho, itens, ordem) e textos
+- **portfolio:** dados de Depoimentos, Como funciona e Perguntas frequentes (contrato espelhando o de serviços)
+- **portfolio:** Valores vira "Serviços" (Experiências e serviços no site)
+- **portfolio:** nova identidade padrão no Estilo (Clássico marfim/ônix/dourado champagne, Elegante com Cormorant Garamond)
+- **upload:** destino de envio da foto de um depoimento (slot testimonial)
+
+### Outras mudanças
+
+- **gif:** ajustes de lint nos testes do Criador de GIFs
+- **gif:** cubit, conversão em lotes com cancelar, telas do Criador de GIFs (opções, progresso, resultado, destino no portfólio)
+
 ## 0.1.78 — 16/12/2026
 
 ### Novidades

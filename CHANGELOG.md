@@ -1,5 +1,21 @@
 # Changelog — Photo Mobile
 
+## 0.1.103 — 17/12/2026
+
+### Novidades
+
+- **portfolio:** Estilo → Cores com paletas prontas (mini página), Suas cores (seletor HSV, sugestões e código), Onde cada cor aparece e selos de leitura
+- **portfolio:** cubit do Estilo salva cores (otimista com volta em erro, digitação com espera de 400 ms, padrão por cor, restaurar tudo, tema mantendo ou trocando as cores)
+- **portfolio:** cores do site no domínio (chaves, hex, contraste WCAG), style.colors/resolvedColors lidos com segurança e 5 temas novos (Pérola, Terracota, Oceano, Grafite, Lavanda)
+
+### Correções
+
+- **portfolio:** as 10 paletas com as cores exatas do site (docs/PORTFOLIO-API.md)
+
+### Outras mudanças
+
+- **portfolio:** cores personalizadas (hex, contraste, JSON, corpos do PUT, cubit com espera) e telas (paletas, manter cores, linhas, destaque no desenho, selos)
+
 ## 0.1.98 — 17/12/2026
 
 ### Novidades

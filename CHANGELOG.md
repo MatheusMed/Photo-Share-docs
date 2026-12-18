@@ -1,5 +1,19 @@
 # Changelog — Photo Mobile
 
+## 0.1.109 — 17/12/2026
+
+### Novidades
+
+- **portfolio:** Estilo → Letras com fonte por parte (Títulos, Textos, Assinatura) e a folha Trocar
+- **portfolio:** cubits das fontes (busca no Google Fonts com espera e páginas, adicionar/enviar/excluir com validação, papel no Estilo com volta em erro), carregador de fontes em tempo real e navegador do Google Fonts
+- **portfolio:** fontes próprias no domínio e nos dados (style.fonts, fontLibrary, limite de envio, catálogo do Google Fonts, envio de arquivo, exclusão e regras de URL do navegador do Google Fonts)
+- **core:** sendBytes com Content-Type e query próprios e códigos de erro das fontes
+
+### Outras mudanças
+
+- **portfolio:** fontes próprias (JSON com e sem style.fonts, chamadas do repositório, URLs do Google Fonts, cubits com espera, páginas e volta em erro, carregador) e telas (cartões, abas, busca, envio, exclusão em uso, navegador com WebView falsa)
+- **portfolio:** dart format no código das fontes
+
 ## 0.1.103 — 17/12/2026
 
 ### Novidades

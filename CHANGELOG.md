@@ -1,5 +1,18 @@
 # Changelog — Photo Mobile
 
+## 0.1.114 — 18/12/2026
+
+### Novidades
+
+- **portfolio:** Estilo → Cores em lista por parte, com uma tela para cada cor
+- **portfolio:** cor própria para cada parte do site no domínio e nos dados
+
+### Outras mudanças
+
+- limita a memória do Gradle no GitHub (build de release morria sem memória, código 143)
+- **portfolio:** cores por parte (14 chaves com e sem a API nova, derivação local, linhas sem mudar os botões, cubit por chave) e a tela nova de Cores (grupos, tela da parte com prévia, salvar e usar a cor da paleta, API antiga só com 7, sem estouro em 360×640 a 1,5×)
+- libera espaço em disco no runner antes do build Android e gera o APK de debug só para arm64
+
 ## 0.1.109 — 17/12/2026
 
 ### Novidades

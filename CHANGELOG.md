@@ -1,5 +1,11 @@
 # Changelog — Photo Mobile
 
+## 0.1.115 — 20/12/2026
+
+### Novidades
+
+- **portfolio:** add slug functionality for section addresses
+
 ## 0.1.114 — 18/12/2026
 
 ### Novidades

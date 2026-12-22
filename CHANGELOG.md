@@ -1,5 +1,16 @@
 # Changelog — Photo Mobile
 
+## 0.1.133 — 22/12/2026
+
+### Novidades
+
+- **images:** BlurHash das fotos de álbum e portfólio sob o esqueleto; prévia da sala sem brilho sobre a miniatura
+- **images:** esqueleto com brilho (shimmer) e BlurHash enquanto a foto carrega, com fade-in
+- **upload:** indicador "Enviando para N destinos" acima da navegação e conjunto no nome do destino
+- **upload:** "Envios" agrupado por destino (progresso, tempo restante, status e ações por álbum/sala)
+- **upload:** fila justa entre destinos (round-robin + teto por destino) e mais fotos em paralelo (4, de 2 a 6)
+- **upload:** limites compartilhados de preparo (2 fotos) e de partes em voo (12) + rede móvel no monitor
+
 ## 0.1.127 — 22/12/2026
 
 ### Novidades

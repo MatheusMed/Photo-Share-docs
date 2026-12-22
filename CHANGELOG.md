@@ -1,5 +1,19 @@
 # Changelog — Photo Mobile
 
+## 0.1.118 — 22/12/2026
+
+### Novidades
+
+- **upload:** seletor de fotos com as mais recentes primeiro e seleção arrastando o dedo
+
+### Correções
+
+- **portfolio:** ajustes de lint no endereço próprio de cada seção
+
+### Outras mudanças
+
+- **portfolio:** endereço próprio de cada seção (leitura com e sem slug/url, slugify, validação local, PUT só com o slug renomeado, renomear com sucesso / INVALID_SLUG / SLUG_TAKEN voltando atrás, linhas com endereço, copiar/compartilhar/abrir, folha de edição com erro do servidor, seção escondida, API antiga sem endereço, Compartilhar seção na barra do editor)
+
 ## 0.1.115 — 20/12/2026
 
 ### Novidades

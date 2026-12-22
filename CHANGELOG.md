@@ -1,5 +1,21 @@
 # Changelog — Photo Mobile
 
+## 0.1.127 — 22/12/2026
+
+### Novidades
+
+- **activity:** tela Registro de atividades (lista estilo log, detalhes ao tocar, filtros, Ao vivo, compartilhar .txt e copiar) no menu Mais
+- **activity:** cubit do registro com filtros, paginação por cursor e atualização ao vivo a cada 10 s (pausa em segundo plano)
+- **activity:** registro de atividades do servidor (GET /me/activity e /me/activity.txt) com leitura tolerante e filtros de período, nível, área e busca
+- **network:** app se identifica em toda chamada à API (X-Client, X-Client-Version, X-Client-Screen com a tela atual do go_router)
+
+### Outras mudanças
+
+- **activity:** tela (lista, expandir, filtros, busca com espera, ao vivo, compartilhar/copiar, vazio, erro, 404, 360×640 a 150 %, acessibilidade)
+- **activity:** cubit (filtros, resposta antiga descartada, paginação, ao vivo com relógio e timer falsos, pausa/retomada)
+- **activity:** leitura do registro (completo, mínimo, campos desconhecidos, itens quebrados, 404, parâmetros da busca, .txt)
+- **network:** cabeçalhos X-Client-* (versão, tela atual, limpeza da tela, cabeçalhos existentes mantidos, buildDio, rastreio do go_router)
+
 ## 0.1.119 — 22/12/2026
 
 ### Correções

@@ -1,5 +1,18 @@
 # Changelog — Photo Mobile
 
+## 0.1.138 — 22/12/2026
+
+### Novidades
+
+- **portfolio:** "Destaque do cartão" no editor de pacote (efeito animado, selo, cor e tamanho)
+- **portfolio:** destaque do cartão "Mais procurado" nos dados (highlightStyle)
+- **portfolio:** "Assinatura manuscrita" no Encerramento (primeiro nome, texto ou não mostrar)
+- **portfolio:** assinatura manuscrita do encerramento nos dados (closing.signature)
+
+### Correções
+
+- **portfolio:** barra "Salvar" sem AnimatedSize com animações reduzidas
+
 ## 0.1.133 — 22/12/2026
 
 ### Novidades

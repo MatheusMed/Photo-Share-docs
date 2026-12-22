@@ -1,5 +1,11 @@
 # Changelog — Photo Mobile
 
+## 0.1.119 — 22/12/2026
+
+### Correções
+
+- **upload:** portfólio deixa reenviar uma foto já enviada antes (não fica mais "Já enviada")
+
 ## 0.1.118 — 22/12/2026
 
 ### Novidades

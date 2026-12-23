@@ -1,5 +1,20 @@
 # Changelog — Photo Mobile
 
+## 0.1.146 — 23/12/2026
+
+### Novidades
+
+- **textos:** exemplos e nomes de reserva neutros no lugar do nome da fotógrafa
+- **site:** "Meu site" em Mais e links montados com o endereço de cada fotógrafo (GET /me/tenant)
+- **envios:** fila em espera enquanto a conta está em análise e retomada após a aprovação
+- **auth:** conta em análise (403 CONTA_INATIVA) mantém o login e mostra só "Cadastro em análise"
+
+### Outras mudanças
+
+- conta em análise, Meu site e links por fotógrafo
+- **site:** leitura do tenant, troca de conta, links e tela Meu site
+- como o app em produção (9fd21fa) reage ao 403 CONTA_INATIVA
+
 ## 0.1.138 — 22/12/2026
 
 ### Novidades

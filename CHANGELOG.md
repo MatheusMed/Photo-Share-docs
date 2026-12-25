@@ -1,5 +1,23 @@
 # Changelog — Photo Mobile
 
+## 0.1.170 — 25/12/2026
+
+### Novidades
+
+- **notificações:** aviso de ensaio sem valor e links do app abrem a tela certa
+- **faturamento:** ensaios sem valor lançado e previsto na agenda
+- **agenda:** pedidos dos clientes, confirmação, histórico e link do cliente
+
+### Correções
+
+- **agenda:** ajustes conferidos com a API real dos pedidos
+- **agenda:** textos do prazo do pedido e aviso com o app aberto não descarta formulário
+
+### Outras mudanças
+
+- segunda parte da agenda
+- pedidos, lançamento, histórico e links do app
+
 ## 0.1.160 — 25/12/2026
 
 ### Novidades

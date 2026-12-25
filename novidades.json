@@ -1,6 +1,17 @@
 {
   "versions": [
     {
+      "version": "0.1.170",
+      "date": "25/12/2026",
+      "items": [
+        "Pedidos de horário: confirme ou recuse os pedidos dos clientes e avise pelo WhatsApp com a mensagem pronta.",
+        "Agendamento pelos pacotes: ligue na Agenda para o cliente pedir horário direto pelo pacote do seu site.",
+        "Agendamentos dos clientes: histórico com busca, tudo o que o cliente preencheu e reenvio do link.",
+        "Faturamento: veja os ensaios sem valor lançado, o previsto na agenda e receba um aviso para lançar.",
+        "Tocar em uma notificação abre direto a tela certa."
+      ]
+    },
+    {
       "version": "0.1.160",
       "date": "25/12/2026",
       "items": [

@@ -1,5 +1,27 @@
 # Changelog — Photo Mobile
 
+## 0.1.158 — 25/12/2026
+
+### Novidades
+
+- **notificações:** avisos da agenda, horário da manhã e abertura do agendamento ou do dia
+- **painel, mais:** próximos ensaios, Agenda e Faturamento só para quem tem o recurso
+- **faturamento:** lançamentos, totais e gráficos de meses e anos
+- **agenda:** mês, dia, próximos, agendamento, disponibilidade, bloqueios e link para clientes
+- **agenda, faturamento:** modelos e repositórios do contrato
+- **recursos:** acesso por conta com GET /me/recursos e saída tranquila no RECURSO_INDISPONIVEL
+- **design:** seletores de data, hora e mês, aviso, etiqueta e proteção de formulário
+- **core:** datas do estúdio em UTC-3, dinheiro em centavos, telefone, requestId e ações de link
+
+### Correções
+
+- **agenda, faturamento:** relógio único do estúdio e textos em uma linha com fonte grande
+
+### Outras mudanças
+
+- Agenda, Faturamento e recursos em FEATURES e API_MAP
+- **agenda, faturamento:** fluxos, acesso, fusos, layout e servidor de mentira do contrato
+
 ## 0.1.146 — 23/12/2026
 
 ### Novidades

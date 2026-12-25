@@ -1,5 +1,11 @@
 # Changelog — Photo Mobile
 
+## 0.1.160 — 25/12/2026
+
+### Novidades
+
+- tela Atualizações com a lista do que mudou em cada versão
+
 ## 0.1.159 — 25/12/2026
 
 ### Novidades

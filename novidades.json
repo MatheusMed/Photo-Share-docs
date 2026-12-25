@@ -1,0 +1,143 @@
+{
+  "versions": [
+    {
+      "version": "0.1.160",
+      "date": "25/12/2026",
+      "items": [
+        "Tela Atualizações: veja o que mudou em cada versão do app."
+      ]
+    },
+    {
+      "version": "0.1.159",
+      "date": "25/12/2026",
+      "items": [
+        "Botão Verificar atualizações no menu Mais."
+      ]
+    },
+    {
+      "version": "0.1.158",
+      "date": "25/12/2026",
+      "items": [
+        "Agenda: calendário do mês, lista do dia, próximos ensaios, horários de atendimento e folgas.",
+        "Link para o cliente agendar sozinho, com botão para salvar na agenda dele.",
+        "Faturamento: lançamentos, totais e gráficos por mês e por ano.",
+        "Avisos de novo agendamento, 1 dia antes, pela manhã e 1 hora antes.",
+        "Agenda e Faturamento aparecem só nas contas liberadas."
+      ]
+    },
+    {
+      "version": "0.1.146",
+      "date": "23/12/2026",
+      "items": [
+        "Meu site: endereço e dados do site de cada fotógrafo.",
+        "Contas novas mostram \"Cadastro em análise\" até serem liberadas."
+      ]
+    },
+    {
+      "version": "0.1.138",
+      "date": "22/12/2026",
+      "items": [
+        "Destaque animado no pacote \"Mais procurado\", com selo, cor e tamanho.",
+        "Assinatura manuscrita do encerramento: seu nome, outro texto ou nada."
+      ]
+    },
+    {
+      "version": "0.1.133",
+      "date": "22/12/2026",
+      "items": [
+        "Envio para vários álbuns e salas ao mesmo tempo, com mais fotos em paralelo.",
+        "Tela Envios organizada por álbum e sala.",
+        "Fotos com efeito de carregamento."
+      ]
+    },
+    {
+      "version": "0.1.127",
+      "date": "22/12/2026",
+      "items": [
+        "Registro de atividades: veja o que foi feito na sua conta, com filtros e busca."
+      ]
+    },
+    {
+      "version": "0.1.119",
+      "date": "22/12/2026",
+      "items": [
+        "Correção: dá para reenviar ao portfólio uma foto já enviada antes."
+      ]
+    },
+    {
+      "version": "0.1.118",
+      "date": "22/12/2026",
+      "items": [
+        "Fotos mais recentes primeiro na hora de escolher.",
+        "Selecione várias fotos arrastando o dedo.",
+        "Endereço próprio para cada parte do portfólio."
+      ]
+    },
+    {
+      "version": "0.1.115",
+      "date": "20/12/2026",
+      "items": [
+        "Preparação dos endereços de cada parte do portfólio."
+      ]
+    },
+    {
+      "version": "0.1.114",
+      "date": "18/12/2026",
+      "items": [
+        "Uma cor para cada parte do site, em telas separadas."
+      ]
+    },
+    {
+      "version": "0.1.109",
+      "date": "17/12/2026",
+      "items": [
+        "Letras do site: Google Fonts, suas próprias fontes e uma fonte para cada parte."
+      ]
+    },
+    {
+      "version": "0.1.103",
+      "date": "17/12/2026",
+      "items": [
+        "Cores do site: 10 paletas prontas ou o código da cor que você quiser.",
+        "Aviso quando a combinação de cores fica difícil de ler."
+      ]
+    },
+    {
+      "version": "0.1.98",
+      "date": "17/12/2026",
+      "items": [
+        "Criador de GIFs a partir de um vídeo.",
+        "Estrutura da página: mude a ordem das partes, esconda e crie blocos.",
+        "Depoimentos, Como funciona e Perguntas frequentes.",
+        "Mais opções de estilo: botões, cantos, espaçamento e capa."
+      ]
+    },
+    {
+      "version": "0.1.78",
+      "date": "16/12/2026",
+      "items": [
+        "Pré-visualizar e Publicar o portfólio.",
+        "Tela Estilo e layout de cada seção.",
+        "Seus álbuns aparecem primeiro ao montar o portfólio."
+      ]
+    },
+    {
+      "version": "0.1.65",
+      "date": "16/12/2026",
+      "items": [
+        "Os cartões do painel abrem a lista já filtrada.",
+        "Progresso animado ao enviar fotos."
+      ]
+    },
+    {
+      "version": "0.1.61",
+      "date": "15/12/2026",
+      "items": [
+        "Atualização do app sem sair dele.",
+        "Meu portfólio: edite capa, seções, álbuns, sobre e contato.",
+        "Cadeado nos álbuns que aguardam pagamento.",
+        "Baixe os originais dos álbuns."
+      ]
+    }
+  ]
+}

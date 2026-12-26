@@ -1,5 +1,28 @@
 # Changelog — Photo Mobile
 
+## 0.1.183 — 26/12/2026
+
+### Novidades
+
+- **portfolio:** esconder e excluir seções de fotos pela lista
+- **portfolio:** assinatura em um lugar só, capa em carrossel e aviso de seção escondida
+- **design:** avisos ganham o X para fechar
+- **notificacoes:** sem a opção de novo agendamento pelo site
+- **agenda:** só o estúdio agenda; envio ao cliente, exclusão e link dos dias livres
+- **portfolio:** dias livres no site e página do agendamento
+
+### Correções
+
+- **portfolio:** texto do menu em linha própria, sem quebrar palavras
+- **design:** aviso com botão some sozinho e não cobre a próxima tela
+- **portfolio:** regras da disponibilidade legíveis e textos mais curtos
+
+### Outras mudanças
+
+- criador de GIF espera o arquivo em vez de um tempo fixo
+- agenda do estúdio, disponibilidade e página do agendamento
+- agenda do estúdio, dias livres e página do agendamento
+
 ## 0.1.170 — 25/12/2026
 
 ### Novidades

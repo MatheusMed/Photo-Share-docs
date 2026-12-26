@@ -1,6 +1,17 @@
 {
   "versions": [
     {
+      "version": "0.1.183",
+      "date": "26/12/2026",
+      "items": [
+        "Só você marca os ensaios: crie, edite, cancele ou exclua, e envie ao cliente um link com a data para ele salvar na agenda do celular.",
+        "Disponibilidade no portfólio: mostre no site os seus dias livres; o cliente toca no dia e chama você no WhatsApp.",
+        "Página do agendamento: escolha entre três modelos de convite, a foto, os textos e a animação.",
+        "Os avisos agora têm um X para fechar e somem sozinhos.",
+        "Se uma seção do portfólio estiver escondida, o app avisa e mostra de novo com um toque."
+      ]
+    },
+    {
       "version": "0.1.170",
       "date": "25/12/2026",
       "items": [
